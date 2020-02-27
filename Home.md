@@ -1,5 +1,6 @@
 
 # Design Doc
+Simple tower defense game with scifi theme aliens vs teched out humans.
 
 ## Towers
 - Standard Tower
